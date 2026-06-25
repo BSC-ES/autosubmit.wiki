@@ -43,7 +43,7 @@ cd $AS_TAG
 git clone -b v$AS_TAG https://github.com/BSC-ES/autosubmit.git $AS_TAG
 source bin/activate
 cd $AS_TAG
-python setup.py install
+python -m pip install .
 ## lua
 cd /appl/AS/modules/autosubmit
 cp default $AS_TAG.lua
