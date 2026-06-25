@@ -4,7 +4,7 @@ Migrated from GitLab, https://earth.bsc.es/gitlab/es/autosubmit/-/wikis/Deployme
 
 * Write the changelog.
 
-* Tag a commit in https://earth.bsc.es/gitlab/es/autosubmit/-/tags with a version number (following vX.Y.Z).
+* Tag a commit in https://github.com/BSC-ES/autosubmit.git with a version number (following vX.Y.Z).
 
 * Pypi: 
 
@@ -40,7 +40,7 @@ AS_TAG="4.1.9"
 cd /appl/AS
 python3.9 -m venv /appl/AS/$AS_TAG
 cd $AS_TAG
-git clone -b v$AS_TAG https://earth.bsc.es/gitlab/es/autosubmit.git $AS_TAG
+git clone -b v$AS_TAG https://github.com/BSC-ES/autosubmit.git $AS_TAG
 source bin/activate
 cd $AS_TAG
 python setup.py install
